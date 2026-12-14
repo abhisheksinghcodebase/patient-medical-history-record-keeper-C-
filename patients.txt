@@ -1,0 +1,8 @@
+101|Aarav Mehta|28|12|1|2026|Viral Fever|Paracetamol 500mg, Cetirizine|500.00
+101|Aarav Mehta|28|24|3|2026|Migraine|Sumatriptan 50mg, Rest|700.00
+102|Priya Nair|34|5|2|2026|Allergic Rhinitis|Loratadine 10mg, Nasal Spray|600.00
+103|Rohan Verma|45|15|3|2026|Hypertension|Amlodipine 5mg|800.00
+104|Sneha Kulkarni|22|2|4|2026|Viral Fever|Paracetamol 500mg, Azithromycin|550.00
+102|Priya Nair|34|18|5|2026|Viral Fever|Dolo 650mg, Vitamin C|500.00
+101|Aarav Mehta|28|10|6|2026|Viral Fever|Paracetamol 650mg, ORS|450.00
+103|Rohan Verma|45|20|6|2026|Hypertension|Amlodipine 5mg, Low Salt Diet|800.00
